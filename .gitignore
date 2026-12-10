@@ -21,3 +21,5 @@ venv/
 .rune/
 actions-runner/
 yaml config/
+yaml config/*.yaml
+!yaml config/*.example.yaml
