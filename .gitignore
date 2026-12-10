@@ -1,0 +1,23 @@
+# Hệ thống & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Python & Môi trường ảo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Biến môi trường & Bảo mật
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Thư mục cục bộ của rag không cần đẩy lên Git
+.rune/
+actions-runner/
+yaml config/
